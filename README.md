@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about te
 - 🎓 Pursuing B.Tech in CSE (AI & ML)
 - 🌱 Learning Web Development and Machine Learning
 - 💡 Interested in Python and problem solving
-- 🚀 Exploring new technologies and building projects
+- 🚀 Exploring new technologies and building projects.
 
 🛠️ Tech Stack
 
